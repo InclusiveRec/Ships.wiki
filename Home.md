@@ -12,8 +12,6 @@ Apprentice:
 
 Journeyman:
 * Caravel
-* Llongboat
 
 Master:
 * Carrack
-* Lcog
