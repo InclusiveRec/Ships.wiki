@@ -11,6 +11,7 @@ Apprentice:
 * Cog
 
 Journeyman:
+* Airship
 * Caravel
 
 Master:
