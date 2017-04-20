@@ -13,6 +13,7 @@ Apprentice:
 Journeyman:
 * Airship
 * Caravel
+* Zeppelin
 
 Master:
 * Carrack
